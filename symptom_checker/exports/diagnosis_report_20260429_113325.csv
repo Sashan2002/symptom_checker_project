@@ -1,0 +1,2 @@
+id,patient_name,symptoms_raw,top_diagnosis,confidence,severity,specialist,timestamp
+1,Sashan Fernando,Fever Headache Cough,Hypoglycemia,10.5,High,Endocrinologist,2026-04-29 11:31:09

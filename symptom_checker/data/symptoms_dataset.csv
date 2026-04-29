@@ -1,0 +1,61 @@
+disease,symptoms,severity,specialist
+Influenza,fever chills headache muscle aches fatigue cough sore throat runny nose,Medium,General Physician
+Common Cold,runny nose sneezing sore throat mild cough congestion mild fever,Low,General Physician
+COVID-19,fever dry cough fatigue shortness of breath loss of smell loss of taste body aches,High,Infectious Disease Specialist
+Pneumonia,chest pain cough fever chills shortness of breath fatigue difficulty breathing,High,Pulmonologist
+Bronchitis,persistent cough mucus production chest discomfort shortness of breath fatigue mild fever,Medium,Pulmonologist
+Asthma,wheezing shortness of breath chest tightness cough difficulty breathing,Medium,Pulmonologist
+Tuberculosis,persistent cough blood in sputum chest pain fatigue weight loss night sweats fever,High,Pulmonologist
+Hypertension,headache dizziness chest pain shortness of breath nosebleeds blurred vision,High,Cardiologist
+Heart Attack,chest pain arm pain jaw pain shortness of breath sweating nausea dizziness,Critical,Cardiologist
+Angina,chest pain chest pressure shortness of breath dizziness fatigue,High,Cardiologist
+Heart Failure,shortness of breath fatigue swollen legs rapid heartbeat reduced ability to exercise,High,Cardiologist
+Diabetes Type 2,frequent urination excessive thirst blurred vision fatigue slow healing cuts weight loss,Medium,Endocrinologist
+Hypoglycemia,shakiness sweating hunger dizziness confusion irritability rapid heartbeat,High,Endocrinologist
+Hyperthyroidism,weight loss rapid heartbeat anxiety tremors sweating heat intolerance,Medium,Endocrinologist
+Hypothyroidism,fatigue weight gain cold intolerance dry skin hair loss depression constipation,Medium,Endocrinologist
+Migraine,severe headache nausea vomiting sensitivity to light sensitivity to sound visual disturbances,Medium,Neurologist
+Stroke,sudden headache facial drooping arm weakness speech difficulty confusion vision problems,Critical,Neurologist
+Epilepsy,seizures temporary confusion staring spells uncontrollable jerking movements,High,Neurologist
+Meningitis,severe headache stiff neck fever sensitivity to light nausea vomiting,Critical,Neurologist
+Parkinson Disease,tremors stiffness slow movement balance problems speech changes,Medium,Neurologist
+Appendicitis,lower right abdominal pain nausea vomiting fever loss of appetite,High,General Surgeon
+Gastritis,stomach pain nausea vomiting bloating indigestion loss of appetite,Medium,Gastroenterologist
+GERD,heartburn chest pain difficulty swallowing regurgitation chronic cough,Medium,Gastroenterologist
+Irritable Bowel Syndrome,abdominal pain bloating diarrhea constipation mucus in stool,Medium,Gastroenterologist
+Peptic Ulcer,burning stomach pain nausea vomiting dark stools weight loss,Medium,Gastroenterologist
+Liver Cirrhosis,fatigue jaundice abdominal swelling nausea easy bruising confusion,High,Gastroenterologist
+Pancreatitis,severe abdominal pain nausea vomiting fever rapid pulse,High,Gastroenterologist
+Kidney Stones,severe back pain side pain lower abdominal pain painful urination blood in urine nausea,High,Urologist
+UTI,burning urination frequent urination cloudy urine pelvic pain strong odor urine,Medium,Urologist
+Kidney Failure,decreased urination swelling fatigue shortness of breath confusion nausea,Critical,Nephrologist
+Anemia,fatigue weakness pale skin shortness of breath dizziness cold hands,Medium,Hematologist
+Leukemia,fatigue weakness frequent infections easy bruising bone pain swollen lymph nodes,Critical,Oncologist
+Malaria,fever chills sweating headache muscle pain nausea vomiting,High,Infectious Disease Specialist
+Dengue,high fever severe headache eye pain joint pain muscle pain rash,High,Infectious Disease Specialist
+Typhoid,prolonged fever headache stomach pain weakness loss of appetite diarrhea,High,Infectious Disease Specialist
+Chicken Pox,itchy rash blisters fever fatigue headache loss of appetite,Medium,Dermatologist
+Measles,high fever cough runny nose red eyes skin rash,High,Infectious Disease Specialist
+Arthritis,joint pain joint swelling stiffness reduced range of motion warmth redness,Medium,Rheumatologist
+Gout,intense joint pain swelling redness warmth limited range of motion,High,Rheumatologist
+Osteoporosis,back pain loss of height bone fractures stooped posture,Medium,Orthopedist
+Eczema,dry skin itching rash swelling crusting scaling,Low,Dermatologist
+Psoriasis,red patches silver scales dry cracked skin itching burning soreness,Medium,Dermatologist
+Acne,pimples blackheads whiteheads cysts oily skin,Low,Dermatologist
+Depression,persistent sadness hopelessness fatigue sleep changes appetite changes concentration problems,Medium,Psychiatrist
+Anxiety,excessive worry restlessness fatigue difficulty concentrating irritability muscle tension,Medium,Psychiatrist
+Bipolar Disorder,mood swings mania depression sleep problems poor judgment reckless behavior,High,Psychiatrist
+Schizophrenia,hallucinations delusions disorganized thinking social withdrawal,High,Psychiatrist
+ADHD,inattention hyperactivity impulsivity forgetfulness difficulty organizing,Medium,Psychiatrist
+Conjunctivitis,red eye discharge itching tearing blurred vision,Low,Ophthalmologist
+Glaucoma,eye pain headache blurred vision rainbow halos around lights,High,Ophthalmologist
+Cataracts,cloudy vision faded colors halos around lights poor night vision,Medium,Ophthalmologist
+Sinusitis,facial pain congestion nasal discharge headache loss of smell,Medium,ENT Specialist
+Tonsillitis,sore throat difficulty swallowing swollen tonsils fever bad breath,Medium,ENT Specialist
+Vertigo,dizziness spinning sensation nausea vomiting balance problems ear ringing,Medium,ENT Specialist
+Hypothermia,shivering confusion slurred speech slow breathing drowsiness,Critical,Emergency Medicine
+Heat Stroke,high body temperature altered mental state nausea vomiting flushed skin rapid breathing,Critical,Emergency Medicine
+Dehydration,extreme thirst dry mouth dark urine dizziness confusion fatigue,Medium,General Physician
+Obesity,excessive weight shortness of breath joint pain snoring fatigue,Medium,Endocrinologist
+Sciatica,lower back pain leg pain numbness tingling weakness in leg,Medium,Orthopedist
+Carpal Tunnel,numbness tingling hand weakness wrist pain burning fingers,Medium,Orthopedist
